@@ -25,5 +25,8 @@
 
 ## 목차
 
+- [타임프레임 확보 가능성](data-timeframes.md) — 검토 · 코인 5거래소×10종 전부 native(실측), Bitget·OKX 일봉 UTC+8 함정, 한국 4h 는 분봉 집계(이력 1년)
+- [공시·실적·뉴스 수집 채널](data-disclosures-news.md) — 제안 · 미국 SEC EDGAR(실측), 한국 OpenDART(키 필요), 코인 거래소 공지 API·RSS
+- [차트 데이터 프로바이더 조사](data-chart-providers.md) — 제안(미확정) · 코인 5거래소 실측, 미국주식 Alpaca, 한국주식 KIS+KRX
 - [파인스크립트 런타임 비교](ref-pine-runtime-selection.md) — 채택 · PineTS 메인(0.13.1 고정, 0.14 npm 게시 시 이전), oakscriptJS 교차검증용, pine-transpiler 반려
 
